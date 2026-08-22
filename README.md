@@ -9,11 +9,13 @@ Application web moderne de conversion, compression et optimisation d'images entr
 - Mode « Optimiser uniquement » (même format, taille réduite)
 - Gestion de la transparence PNG/WEBP → JPG (fond blanc, noir ou couleur)
 - Redimensionnement avec conservation des proportions
-- Conversion par lot avec barre de progression
+- Conversion par lot avec barre de progression et état par fichier
 - Téléchargement unitaire ou archive ZIP (JSZip)
 - Validation sécurisée : MIME type, signature binaire, max 25 Mo
 - Pages SEO dédiées en français
 - Interface responsive et accessible (WCAG AA)
+- Thème clair / sombre persistant (localStorage) avec script anti-flash
+- Design d'interface : header sticky, menu « Convertisseurs », liste de fichiers avec badges de format, résultats avant/après avec barre de gain
 
 ## Prérequis
 

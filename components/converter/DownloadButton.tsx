@@ -40,7 +40,7 @@ export function DownloadButton({ files }: DownloadButtonProps) {
     <Button
       type="button"
       size="lg"
-      className="w-full bg-emerald-600 hover:bg-emerald-700 sm:w-auto"
+      className="w-full bg-emerald-600 shadow-md shadow-emerald-600/25 transition-all hover:bg-emerald-700 hover:shadow-lg hover:shadow-emerald-600/30 sm:w-auto"
       onClick={handleDownload}
       disabled={isDownloading}
       aria-label={
